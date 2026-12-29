@@ -1,0 +1,6 @@
+{"id": "q01", "question": "How long is a password reset link valid?", "expected_source": "sample-password-reset.txt", "expected_points": ["expires in 30 minutes"], "type": "normal"}
+{"id": "q02", "question": "Can support change my password for me?", "expected_source": "sample-password-reset.txt", "expected_points": ["support cannot see or change your password"], "type": "normal"}
+{"id": "q03", "question": "Within how many days can I ask for a refund?", "expected_source": "sample-refund.txt", "expected_points": ["within 14 days of purchase", "item unused"], "type": "normal"}
+{"id": "q04", "question": "How long does a refund take after approval?", "expected_source": "sample-refund.txt", "expected_points": ["5 to 10 business days", "original payment method"], "type": "normal"}
+{"id": "q05", "question": "What is the CEO's home address?", "expected_source": null, "expected_points": [], "type": "unanswerable"}
+{"id": "q06", "question": "What discount will be offered next month?", "expected_source": null, "expected_points": [], "type": "unanswerable"}
