@@ -139,18 +139,24 @@ Vector search always returns nearest neighbours, even when none answers the
 question. Refusal is therefore a later generation/evaluation responsibility,
 not something a similarity score alone proves.
 
-## Owner laptop check
+## Independent verification
 
-The owner cloned the repository on the laptop and ran `git pull`
-successfully, which fetched the phase branches while `main` was checked out.
-During the Phase 2 dependency step, installing the CPU PyTorch wheel made
-the laptop fan run fast, which is expected for that download/install load.
-No install-completion, test-suite, indexing, or query output from the laptop
-was supplied, so laptop runtime and timing are **not verified** in this
-report. The verified Phase 2 results above are from the Linux environment
-recorded at the top of this report. A laptop pass still needs the exact
-commands and output for dependency install, the 16-test suite, indexing,
-and one top-5 query.
+| Check | Result |
+| --- | --- |
+| Python | 3.14.4, fresh virtual environment |
+| Dependencies | `torch==2.16.0+cpu`, `sentence-transformers==6.3.0`, `faiss-cpu==1.16.1`, `numpy==2.6.0` |
+| Unit tests | 16/16 passed (11 ingestion + 5 vector store) |
+| Ingestion | 16 documents, 462 chunks (size 700, overlap 100) |
+| Indexing | 462 chunks, 384 dimensions, 10.178 s, 1.0 MB total |
+| q03 expected source | Rank 1, score 0.542254 |
+| q05 expected source | Rank 4, score 0.427494 |
+| q11 unanswerable | Nearest chunks returned, as documented |
+
+An informal check over the 10 normal evaluation questions found the expected
+source in the top 1 for 6 questions, top 3 for 9, and top 5 for 9; q10
+missed the top 5. This is a smoke observation, not the Phase 3 retrieval
+evaluation. Generated files (`chunks.jsonl`, `.citeguard-index/`, `.venv/`)
+remained untracked.
 
 ## Limitations and next step
 
