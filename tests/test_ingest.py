@@ -53,11 +53,46 @@ class EvalFileTests(unittest.TestCase):
     def test_questions_jsonl_schema(self):
         path = Path(__file__).resolve().parents[1] / "eval" / "questions.jsonl"
         rows = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
-        self.assertGreaterEqual(len(rows), 6)
+        self.assertGreaterEqual(len(rows), 10)
         self.assertGreaterEqual(sum(r["type"] == "unanswerable" for r in rows), 2)
         for row in rows:
             self.assertTrue({"id", "question", "expected_source", "expected_points", "type"} <= set(row))
 
+
+
+class HardeningTests(unittest.TestCase):
+    def test_actual_overlap_content(self):
+        text = " ".join(f"word{i}" for i in range(300))
+        chunks = chunk_text(text, chunk_size=700, overlap=100)
+        self.assertGreater(len(chunks), 1)
+        for a, b in zip(chunks, chunks[1:]):
+            shared = max(i for i in range(1, min(len(a), len(b)) + 1) if a[-i:] == b[:i])
+            self.assertGreaterEqual(shared, 50)  # word-aligned, close to 100
+            self.assertLessEqual(shared, 100)
+
+    def test_no_space_long_word_and_invalid_configs(self):
+        chunks = chunk_text("x" * 2000, chunk_size=700, overlap=100)
+        self.assertTrue(all(len(c) <= 700 for c in chunks))
+        for size, ov in [(0, 0), (-1, 0), (100, -1), (100, 100), (100, 101)]:
+            with self.assertRaises(ValueError):
+                chunk_text("hello", chunk_size=size, overlap=ov)
+
+    def test_nested_discovery_sections_and_bad_utf8(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            data = Path(tmp); (data / "sub").mkdir()
+            (data / "sub" / "a.MD").write_text("intro text\n\n# Setup\nsteps\n\n## Details\nmore\n", encoding="utf-8")
+            (data / "b.txt").write_text("plain", encoding="utf-8")
+            (data / "bad.txt").write_bytes(b"\xff\xfe invalid")
+            (data / "ws.txt").write_text("   \n", encoding="utf-8")
+            chunks, warnings = build_chunks(data)
+            self.assertEqual([c.source for c in chunks], ["b.txt", "sub/a.MD", "sub/a.MD", "sub/a.MD"])
+            self.assertEqual([c.section for c in chunks[1:]], ["", "Setup", "Details"])
+            self.assertEqual([c.index for c in chunks[1:]], [0, 1, 2])
+            self.assertTrue(any("UTF-8" in w for w in warnings))
+            self.assertTrue(any("empty" in w for w in warnings))
+
+    def test_missing_dir(self):
+        self.assertEqual(load_documents(Path("/nonexistent-citeguard")), [])
 
 if __name__ == "__main__":
     unittest.main()

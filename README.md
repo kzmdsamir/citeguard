@@ -41,6 +41,7 @@ Options: `python ingest.py --data data --out chunks.jsonl --chunk-size 700 --ove
 ## Reports
 
 - [Day 1 starter report](docs/reports/2026-12-29-day1-starter-report.md)
+- [Phase 1 audit and hardening](docs/reports/2026-12-29-phase1-audit-hardening.md)
 
 ## Data rule
 

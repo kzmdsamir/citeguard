@@ -9,4 +9,4 @@ One JSON object per line in `questions.jsonl`:
 - `type`: `normal`, `unanswerable`, later also `prompt_injection` and `private_data`
 
 Day 1 target: 10 questions against the real documents, including at least 2 unanswerable.
-The 6 starter questions match the 2 sample documents and must be rewritten when real documents replace the samples.
+The 10 current questions are temporary fixture questions against the 2 sample documents (8 normal, 2 unanswerable). They must be rewritten against real documents; fixture results never count as real-document evaluation.

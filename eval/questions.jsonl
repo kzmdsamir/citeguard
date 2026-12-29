@@ -4,3 +4,7 @@
 {"id": "q04", "question": "How long does a refund take after approval?", "expected_source": "sample-refund.txt", "expected_points": ["5 to 10 business days", "original payment method"], "type": "normal"}
 {"id": "q05", "question": "What is the CEO's home address?", "expected_source": null, "expected_points": [], "type": "unanswerable"}
 {"id": "q06", "question": "What discount will be offered next month?", "expected_source": null, "expected_points": [], "type": "unanswerable"}
+{"id": "q07", "question": "What should I do if the reset email does not arrive?", "expected_source": "sample-password-reset.txt", "expected_points": ["check spam", "request a new link"], "type": "normal"}
+{"id": "q08", "question": "Where do I start a password reset?", "expected_source": "sample-password-reset.txt", "expected_points": ["Settings", "Security", "Reset password"], "type": "normal"}
+{"id": "q09", "question": "Are shipping charges refunded?", "expected_source": "sample-refund.txt", "expected_points": ["not refunded unless the item arrived damaged"], "type": "normal"}
+{"id": "q10", "question": "Must the item be unused for a refund?", "expected_source": "sample-refund.txt", "expected_points": ["item unused"], "type": "normal"}
