@@ -101,7 +101,11 @@ def build_chunks(data_dir: Path, chunk_size: int = DEFAULT_CHUNK_SIZE,
     warnings: list[str] = []
     for path in load_documents(data_dir):
         relative = path.relative_to(data_dir).as_posix()
-        text = path.read_text(encoding="utf-8", errors="strict")
+        try:
+            text = path.read_text(encoding="utf-8", errors="strict")
+        except UnicodeDecodeError:
+            warnings.append(f"invalid UTF-8 skipped: {relative}")
+            continue
         if not text.strip():
             warnings.append(f"empty document skipped: {relative}")
             continue
@@ -132,9 +136,16 @@ def main() -> int:
     if not documents:
         print(f"No .txt/.md files in {data_dir}/ - add documents you own first.")
         return 1
-    chunks, warnings = build_chunks(data_dir, args.chunk_size, args.overlap)
+    try:
+        chunks, warnings = build_chunks(data_dir, args.chunk_size, args.overlap)
+    except ValueError as exc:
+        print(f"Invalid configuration: {exc}")
+        return 2
     for warning in warnings:
         print("WARNING:", warning)
+    if not chunks:
+        print("No chunks produced - documents are empty or unreadable.")
+        return 1
     by_source: dict[str, int] = {}
     for chunk in chunks:
         by_source[chunk.source] = by_source.get(chunk.source, 0) + 1
