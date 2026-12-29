@@ -139,6 +139,19 @@ Vector search always returns nearest neighbours, even when none answers the
 question. Refusal is therefore a later generation/evaluation responsibility,
 not something a similarity score alone proves.
 
+## Owner laptop check
+
+The owner cloned the repository on the laptop and ran `git pull`
+successfully, which fetched the phase branches while `main` was checked out.
+During the Phase 2 dependency step, installing the CPU PyTorch wheel made
+the laptop fan run fast, which is expected for that download/install load.
+No install-completion, test-suite, indexing, or query output from the laptop
+was supplied, so laptop runtime and timing are **not verified** in this
+report. The verified Phase 2 results above are from the Linux environment
+recorded at the top of this report. A laptop pass still needs the exact
+commands and output for dependency install, the 16-test suite, indexing,
+and one top-5 query.
+
 ## Limitations and next step
 
 - No retrieval hit rate has been measured yet.
