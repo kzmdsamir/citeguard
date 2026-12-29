@@ -8,7 +8,14 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-from vector_store import VectorStoreError, build_index, load_chunks, load_index, search
+from vector_store import (
+    VectorStoreError,
+    build_index,
+    embedding_text,
+    load_chunks,
+    load_index,
+    search,
+)
 
 HAS_FAISS = importlib.util.find_spec("faiss") is not None
 
@@ -35,6 +42,14 @@ CHUNKS = [
 
 @unittest.skipUnless(HAS_FAISS, "faiss-cpu not installed")
 class VectorStoreTests(unittest.TestCase):
+    def test_embedding_text_adds_context_without_changing_chunk(self):
+        chunk = dict(CHUNKS[0])
+        self.assertEqual(
+            embedding_text(chunk),
+            "Source: a.md\nSection: Auth\n\ntoken token database",
+        )
+        self.assertEqual(chunk["text"], "token token database")
+
     def test_metadata_round_trip_and_ranking(self):
         with tempfile.TemporaryDirectory() as tmp:
             index_dir = Path(tmp) / "index"

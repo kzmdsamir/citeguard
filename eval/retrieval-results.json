@@ -1,0 +1,924 @@
+{
+  "question_count": 20,
+  "normal_count": 18,
+  "unanswerable_count": 2,
+  "top_k": 5,
+  "metrics": {
+    "top_1_hits": 8,
+    "top_3_hits": 14,
+    "top_5_hits": 17,
+    "top_1_hit_rate": 0.444444,
+    "top_3_hit_rate": 0.777778,
+    "top_5_hit_rate": 0.944444,
+    "mrr_at_5": 0.619444
+  },
+  "questions": [
+    {
+      "id": "q01",
+      "type": "normal",
+      "question": "What are the seven application pipeline stages?",
+      "expected_source": "job-tracker/SYSTEM_OVERVIEW.md",
+      "expected_source_rank": 5,
+      "top_score": 0.472919,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "job-tracker/DOMAIN_AND_WORKFLOWS.md#43",
+          "source": "job-tracker/DOMAIN_AND_WORKFLOWS.md",
+          "section": "11. Summary status table",
+          "score": 0.472919
+        },
+        {
+          "rank": 2,
+          "chunk_id": "job-tracker/TECHNICAL_DEBT_AND_ROADMAP.md#1",
+          "source": "job-tracker/TECHNICAL_DEBT_AND_ROADMAP.md",
+          "section": "Technical Debt and Roadmap",
+          "score": 0.471733
+        },
+        {
+          "rank": 3,
+          "chunk_id": "job-tracker/README.md#4",
+          "source": "job-tracker/README.md",
+          "section": "Diagrams",
+          "score": 0.444272
+        },
+        {
+          "rank": 4,
+          "chunk_id": "job-tracker/EXECUTIVE_SUMMARY.md#2",
+          "source": "job-tracker/EXECUTIVE_SUMMARY.md",
+          "section": "Maturity rubric (evidence-based, no percentages)",
+          "score": 0.439874
+        },
+        {
+          "rank": 5,
+          "chunk_id": "job-tracker/SYSTEM_OVERVIEW.md#2",
+          "source": "job-tracker/SYSTEM_OVERVIEW.md",
+          "section": "Product purpose",
+          "score": 0.432068
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "normal",
+      "question": "How many database tables are modelled, and which database engine is used?",
+      "expected_source": "job-tracker/DATABASE_ARCHITECTURE.md",
+      "expected_source_rank": 3,
+      "top_score": 0.467662,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "job-tracker/DATABASE_ERD.md#0",
+          "source": "job-tracker/DATABASE_ERD.md",
+          "section": "Database ERD",
+          "score": 0.467662
+        },
+        {
+          "rank": 2,
+          "chunk_id": "job-tracker/DATABASE_ERD.md#2",
+          "source": "job-tracker/DATABASE_ERD.md",
+          "section": "Verification taxonomy (verbatim)",
+          "score": 0.410133
+        },
+        {
+          "rank": 3,
+          "chunk_id": "job-tracker/DATABASE_ARCHITECTURE.md#0",
+          "source": "job-tracker/DATABASE_ARCHITECTURE.md",
+          "section": "Database Architecture",
+          "score": 0.375006
+        },
+        {
+          "rank": 4,
+          "chunk_id": "job-tracker/DATABASE_ARCHITECTURE.md#5",
+          "source": "job-tracker/DATABASE_ARCHITECTURE.md",
+          "section": "2. Table inventory (15 tables)",
+          "score": 0.366649
+        },
+        {
+          "rank": 5,
+          "chunk_id": "job-tracker/DATABASE_ARCHITECTURE.md#44",
+          "source": "job-tracker/DATABASE_ARCHITECTURE.md",
+          "section": "9. Summary of database risks",
+          "score": 0.344199
+        }
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "normal",
+      "question": "How many MCP tools, resources, and prompts does each surface expose?",
+      "expected_source": "job-tracker/MCP_TOOLS_RESOURCES_PROMPTS.md",
+      "expected_source_rank": 3,
+      "top_score": 0.507372,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "job-tracker/GLOSSARY.md#13",
+          "source": "job-tracker/GLOSSARY.md",
+          "section": "MCP terms",
+          "score": 0.507372
+        },
+        {
+          "rank": 2,
+          "chunk_id": "job-tracker/MCP_ARCHITECTURE.md#25",
+          "source": "job-tracker/MCP_ARCHITECTURE.md",
+          "section": "7. Prompt-injection posture (MCP-specific)",
+          "score": 0.504732
+        },
+        {
+          "rank": 3,
+          "chunk_id": "job-tracker/MCP_TOOLS_RESOURCES_PROMPTS.md#7",
+          "source": "job-tracker/MCP_TOOLS_RESOURCES_PROMPTS.md",
+          "section": "1. Tools — parity matrix",
+          "score": 0.502843
+        },
+        {
+          "rank": 4,
+          "chunk_id": "job-tracker/MCP_ARCHITECTURE.md#7",
+          "source": "job-tracker/MCP_ARCHITECTURE.md",
+          "section": "2. The two transports side by side",
+          "score": 0.476062
+        },
+        {
+          "rank": 5,
+          "chunk_id": "job-tracker/MCP_TOOLS_RESOURCES_PROMPTS.md#8",
+          "source": "job-tracker/MCP_TOOLS_RESOURCES_PROMPTS.md",
+          "section": "2. Tool specifications",
+          "score": 0.4758
+        }
+      ]
+    },
+    {
+      "id": "q04",
+      "type": "normal",
+      "question": "Where are the backend, frontend, and database hosted according to the deployment document?",
+      "expected_source": "job-tracker/DEPLOYMENT_INFRASTRUCTURE.md",
+      "expected_source_rank": 1,
+      "top_score": 0.505569,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "job-tracker/DEPLOYMENT_INFRASTRUCTURE.md#0",
+          "source": "job-tracker/DEPLOYMENT_INFRASTRUCTURE.md",
+          "section": "Deployment & Infrastructure",
+          "score": 0.505569
+        },
+        {
+          "rank": 2,
+          "chunk_id": "job-tracker/BACKEND_ARCHITECTURE.md#52",
+          "source": "job-tracker/BACKEND_ARCHITECTURE.md",
+          "section": "10. Tests and verification performed",
+          "score": 0.453154
+        },
+        {
+          "rank": 3,
+          "chunk_id": "job-tracker/SYSTEM_OVERVIEW.md#19",
+          "source": "job-tracker/SYSTEM_OVERVIEW.md",
+          "section": "Cross-references",
+          "score": 0.411196
+        },
+        {
+          "rank": 4,
+          "chunk_id": "job-tracker/DEPLOYMENT_INFRASTRUCTURE.md#11",
+          "source": "job-tracker/DEPLOYMENT_INFRASTRUCTURE.md",
+          "section": "Frontend (`frontend/`)",
+          "score": 0.397879
+        },
+        {
+          "rank": 5,
+          "chunk_id": "job-tracker/README.md#2",
+          "source": "job-tracker/README.md",
+          "section": "Documents",
+          "score": 0.388365
+        }
+      ]
+    },
+    {
+      "id": "q05",
+      "type": "normal",
+      "question": "How is a personal access token stored after creation?",
+      "expected_source": "job-tracker/API_REFERENCE.md",
+      "expected_source_rank": 5,
+      "top_score": 0.488312,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "job-tracker/GLOSSARY.md#7",
+          "source": "job-tracker/GLOSSARY.md",
+          "section": "Auth terms",
+          "score": 0.488312
+        },
+        {
+          "rank": 2,
+          "chunk_id": "job-tracker/BACKEND_ARCHITECTURE.md#23",
+          "source": "job-tracker/BACKEND_ARCHITECTURE.md",
+          "section": "5. Authentication and authorization (backend view)",
+          "score": 0.420512
+        },
+        {
+          "rank": 3,
+          "chunk_id": "job-tracker/DATABASE_ARCHITECTURE.md#27",
+          "source": "job-tracker/DATABASE_ARCHITECTURE.md",
+          "section": "OAuth tables (`app/models.py:272-370`)",
+          "score": 0.418617
+        },
+        {
+          "rank": 4,
+          "chunk_id": "job-tracker/GLOSSARY.md#10",
+          "source": "job-tracker/GLOSSARY.md",
+          "section": "Auth terms",
+          "score": 0.411901
+        },
+        {
+          "rank": 5,
+          "chunk_id": "job-tracker/API_REFERENCE.md#38",
+          "source": "job-tracker/API_REFERENCE.md",
+          "section": "OAuth 2.1 and discovery (`app/oauth.py`)",
+          "score": 0.403837
+        }
+      ]
+    },
+    {
+      "id": "q06",
+      "type": "normal",
+      "question": "How is an application owned if it has no user_id column?",
+      "expected_source": "job-tracker/DOMAIN_AND_WORKFLOWS.md",
+      "expected_source_rank": 2,
+      "top_score": 0.464236,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "job-tracker/BACKEND_ARCHITECTURE.md#35",
+          "source": "job-tracker/BACKEND_ARCHITECTURE.md",
+          "section": "Ownership / IDOR",
+          "score": 0.464236
+        },
+        {
+          "rank": 2,
+          "chunk_id": "job-tracker/DOMAIN_AND_WORKFLOWS.md#5",
+          "source": "job-tracker/DOMAIN_AND_WORKFLOWS.md",
+          "section": "1. Domain model",
+          "score": 0.443778
+        },
+        {
+          "rank": 3,
+          "chunk_id": "job-tracker/DATABASE_ARCHITECTURE.md#7",
+          "source": "job-tracker/DATABASE_ARCHITECTURE.md",
+          "section": "Ownership (tenant) column per table",
+          "score": 0.427034
+        },
+        {
+          "rank": 4,
+          "chunk_id": "job-tracker/DATABASE_ARCHITECTURE.md#6",
+          "source": "job-tracker/DATABASE_ARCHITECTURE.md",
+          "section": "Ownership (tenant) column per table",
+          "score": 0.40362
+        },
+        {
+          "rank": 5,
+          "chunk_id": "job-tracker/BACKEND_ARCHITECTURE.md#34",
+          "source": "job-tracker/BACKEND_ARCHITECTURE.md",
+          "section": "Ownership / IDOR",
+          "score": 0.391116
+        }
+      ]
+    },
+    {
+      "id": "q07",
+      "type": "normal",
+      "question": "Which applications can qualify as stale in analytics?",
+      "expected_source": "job-tracker/ANALYTICS_ARCHITECTURE.md",
+      "expected_source_rank": 1,
+      "top_score": 0.741876,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "job-tracker/ANALYTICS_ARCHITECTURE.md#25",
+          "source": "job-tracker/ANALYTICS_ARCHITECTURE.md",
+          "section": "4.4 Stale applications",
+          "score": 0.741876
+        },
+        {
+          "rank": 2,
+          "chunk_id": "job-tracker/ANALYTICS_ARCHITECTURE.md#27",
+          "source": "job-tracker/ANALYTICS_ARCHITECTURE.md",
+          "section": "4.4 Stale applications",
+          "score": 0.579745
+        },
+        {
+          "rank": 3,
+          "chunk_id": "job-tracker/FRONTEND_ARCHITECTURE.md#37",
+          "source": "job-tracker/FRONTEND_ARCHITECTURE.md",
+          "section": "8. Analytics and KPI rendering",
+          "score": 0.573831
+        },
+        {
+          "rank": 4,
+          "chunk_id": "job-tracker/FRONTEND_ARCHITECTURE.md#38",
+          "source": "job-tracker/FRONTEND_ARCHITECTURE.md",
+          "section": "8. Analytics and KPI rendering",
+          "score": 0.572846
+        },
+        {
+          "rank": 5,
+          "chunk_id": "job-tracker/MCP_TOOLS_RESOURCES_PROMPTS.md#24",
+          "source": "job-tracker/MCP_TOOLS_RESOURCES_PROMPTS.md",
+          "section": "11. `get_pipeline_analytics(window_days=30, stale_days=14)`",
+          "score": 0.558306
+        }
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "normal",
+      "question": "What is the frontend 100-row ceiling?",
+      "expected_source": "job-tracker/FRONTEND_ARCHITECTURE.md",
+      "expected_source_rank": 1,
+      "top_score": 0.340395,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "job-tracker/FRONTEND_ARCHITECTURE.md#51",
+          "source": "job-tracker/FRONTEND_ARCHITECTURE.md",
+          "section": "11. Styling, theme, and responsiveness",
+          "score": 0.340395
+        },
+        {
+          "rank": 2,
+          "chunk_id": "job-tracker/FRONTEND_ARCHITECTURE.md#16",
+          "source": "job-tracker/FRONTEND_ARCHITECTURE.md",
+          "section": "4. Data loading and the 100-row ceiling",
+          "score": 0.29528
+        },
+        {
+          "rank": 3,
+          "chunk_id": "job-tracker/FRONTEND_ARCHITECTURE.md#35",
+          "source": "job-tracker/FRONTEND_ARCHITECTURE.md",
+          "section": "7. Component map",
+          "score": 0.254332
+        },
+        {
+          "rank": 4,
+          "chunk_id": "job-tracker/EXECUTIVE_SUMMARY.md#2",
+          "source": "job-tracker/EXECUTIVE_SUMMARY.md",
+          "section": "Maturity rubric (evidence-based, no percentages)",
+          "score": 0.249398
+        },
+        {
+          "rank": 5,
+          "chunk_id": "job-tracker/FRONTEND_ARCHITECTURE.md#36",
+          "source": "job-tracker/FRONTEND_ARCHITECTURE.md",
+          "section": "7. Component map",
+          "score": 0.230197
+        }
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "normal",
+      "question": "What test results and coverage status does the testing document report?",
+      "expected_source": "job-tracker/TESTING_AND_QUALITY.md",
+      "expected_source_rank": 1,
+      "top_score": 0.548734,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "job-tracker/TESTING_AND_QUALITY.md#0",
+          "source": "job-tracker/TESTING_AND_QUALITY.md",
+          "section": "Testing & Quality",
+          "score": 0.548734
+        },
+        {
+          "rank": 2,
+          "chunk_id": "job-tracker/TESTING_AND_QUALITY.md#8",
+          "source": "job-tracker/TESTING_AND_QUALITY.md",
+          "section": "What is tested vs untested",
+          "score": 0.489937
+        },
+        {
+          "rank": 3,
+          "chunk_id": "job-tracker/TESTING_AND_QUALITY.md#7",
+          "source": "job-tracker/TESTING_AND_QUALITY.md",
+          "section": "Test suite inventory",
+          "score": 0.461533
+        },
+        {
+          "rank": 4,
+          "chunk_id": "job-tracker/TESTING_AND_QUALITY.md#9",
+          "source": "job-tracker/TESTING_AND_QUALITY.md",
+          "section": "What is tested vs untested",
+          "score": 0.450529
+        },
+        {
+          "rank": 5,
+          "chunk_id": "job-tracker/DOMAIN_AND_WORKFLOWS.md#42",
+          "source": "job-tracker/DOMAIN_AND_WORKFLOWS.md",
+          "section": "10. Test evidence (inspected, not executed in this slice)",
+          "score": 0.443104
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "normal",
+      "question": "What three credential types does the backend support?",
+      "expected_source": "job-tracker/BACKEND_ARCHITECTURE.md",
+      "expected_source_rank": 4,
+      "top_score": 0.509716,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "job-tracker/EXECUTIVE_SUMMARY.md#1",
+          "source": "job-tracker/EXECUTIVE_SUMMARY.md",
+          "section": "Verdict",
+          "score": 0.509716
+        },
+        {
+          "rank": 2,
+          "chunk_id": "job-tracker/FRONTEND_ARCHITECTURE.md#1",
+          "source": "job-tracker/FRONTEND_ARCHITECTURE.md",
+          "section": "1. Verdict",
+          "score": 0.457358
+        },
+        {
+          "rank": 3,
+          "chunk_id": "job-tracker/GLOSSARY.md#0",
+          "source": "job-tracker/GLOSSARY.md",
+          "section": "Glossary",
+          "score": 0.430292
+        },
+        {
+          "rank": 4,
+          "chunk_id": "job-tracker/BACKEND_ARCHITECTURE.md#30",
+          "source": "job-tracker/BACKEND_ARCHITECTURE.md",
+          "section": "5. Authentication and authorization (backend view)",
+          "score": 0.429459
+        },
+        {
+          "rank": 5,
+          "chunk_id": "job-tracker/BACKEND_ARCHITECTURE.md#4",
+          "source": "job-tracker/BACKEND_ARCHITECTURE.md",
+          "section": "1. Snapshot",
+          "score": 0.429304
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "type": "unanswerable",
+      "question": "What is the monthly hosting bill for the production deployment?",
+      "expected_source": null,
+      "expected_source_rank": null,
+      "top_score": 0.4343,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "job-tracker/DEPLOYMENT_INFRASTRUCTURE.md#0",
+          "source": "job-tracker/DEPLOYMENT_INFRASTRUCTURE.md",
+          "section": "Deployment & Infrastructure",
+          "score": 0.4343
+        },
+        {
+          "rank": 2,
+          "chunk_id": "job-tracker/TECHNICAL_DEBT_AND_ROADMAP.md#2",
+          "source": "job-tracker/TECHNICAL_DEBT_AND_ROADMAP.md",
+          "section": "Technical Debt and Roadmap",
+          "score": 0.32692
+        },
+        {
+          "rank": 3,
+          "chunk_id": "job-tracker/FRONTEND_ARCHITECTURE.md#56",
+          "source": "job-tracker/FRONTEND_ARCHITECTURE.md",
+          "section": "12. Known gaps and risks (frontend slice)",
+          "score": 0.325506
+        },
+        {
+          "rank": 4,
+          "chunk_id": "job-tracker/DEPLOYMENT_INFRASTRUCTURE.md#3",
+          "source": "job-tracker/DEPLOYMENT_INFRASTRUCTURE.md",
+          "section": "Hosting topology (as evidenced)",
+          "score": 0.321722
+        },
+        {
+          "rank": 5,
+          "chunk_id": "job-tracker/DEPLOYMENT_INFRASTRUCTURE.md#10",
+          "source": "job-tracker/DEPLOYMENT_INFRASTRUCTURE.md",
+          "section": "Backend (`app/`)",
+          "score": 0.320479
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "type": "unanswerable",
+      "question": "Which companies has the owner personally applied to?",
+      "expected_source": null,
+      "expected_source_rank": null,
+      "top_score": 0.296091,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "job-tracker/API_REFERENCE.md#15",
+          "source": "job-tracker/API_REFERENCE.md",
+          "section": "Companies (`/companies`, `app/routes.py:58`)",
+          "score": 0.296091
+        },
+        {
+          "rank": 2,
+          "chunk_id": "job-tracker/BACKEND_ARCHITECTURE.md#39",
+          "source": "job-tracker/BACKEND_ARCHITECTURE.md",
+          "section": "6. Transactions, idempotency, concurrency",
+          "score": 0.293239
+        },
+        {
+          "rank": 3,
+          "chunk_id": "job-tracker/DATABASE_ARCHITECTURE.md#7",
+          "source": "job-tracker/DATABASE_ARCHITECTURE.md",
+          "section": "Ownership (tenant) column per table",
+          "score": 0.291828
+        },
+        {
+          "rank": 4,
+          "chunk_id": "job-tracker/GLOSSARY.md#1",
+          "source": "job-tracker/GLOSSARY.md",
+          "section": "Domain terms",
+          "score": 0.271939
+        },
+        {
+          "rank": 5,
+          "chunk_id": "job-tracker/DATABASE_ERD.md#9",
+          "source": "job-tracker/DATABASE_ERD.md",
+          "section": "Relationship matrix",
+          "score": 0.271228
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "type": "normal",
+      "question": "What is the first top priority in the executive summary?",
+      "expected_source": "job-tracker/EXECUTIVE_SUMMARY.md",
+      "expected_source_rank": 3,
+      "top_score": 0.344139,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "job-tracker/ANALYTICS_ARCHITECTURE.md#16",
+          "source": "job-tracker/ANALYTICS_ARCHITECTURE.md",
+          "section": "3.3 Reached stages and responded",
+          "score": 0.344139
+        },
+        {
+          "rank": 2,
+          "chunk_id": "job-tracker/README.md#3",
+          "source": "job-tracker/README.md",
+          "section": "Documents",
+          "score": 0.262383
+        },
+        {
+          "rank": 3,
+          "chunk_id": "job-tracker/EXECUTIVE_SUMMARY.md#2",
+          "source": "job-tracker/EXECUTIVE_SUMMARY.md",
+          "section": "Maturity rubric (evidence-based, no percentages)",
+          "score": 0.252663
+        },
+        {
+          "rank": 4,
+          "chunk_id": "job-tracker/ANALYTICS_ARCHITECTURE.md#37",
+          "source": "job-tracker/ANALYTICS_ARCHITECTURE.md",
+          "section": "5. Daily triage",
+          "score": 0.243383
+        },
+        {
+          "rank": 5,
+          "chunk_id": "job-tracker/FRONTEND_ARCHITECTURE.md#36",
+          "source": "job-tracker/FRONTEND_ARCHITECTURE.md",
+          "section": "7. Component map",
+          "score": 0.243079
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "type": "normal",
+      "question": "How do the local and remote MCP transports differ in credential and data path?",
+      "expected_source": "job-tracker/MCP_ARCHITECTURE.md",
+      "expected_source_rank": 1,
+      "top_score": 0.52878,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "job-tracker/MCP_ARCHITECTURE.md#3",
+          "source": "job-tracker/MCP_ARCHITECTURE.md",
+          "section": "1. SDK and versions",
+          "score": 0.52878
+        },
+        {
+          "rank": 2,
+          "chunk_id": "job-tracker/GLOSSARY.md#13",
+          "source": "job-tracker/GLOSSARY.md",
+          "section": "MCP terms",
+          "score": 0.516859
+        },
+        {
+          "rank": 3,
+          "chunk_id": "job-tracker/MCP_ARCHITECTURE.md#20",
+          "source": "job-tracker/MCP_ARCHITECTURE.md",
+          "section": "6. Parity: names match, payloads drift",
+          "score": 0.505774
+        },
+        {
+          "rank": 4,
+          "chunk_id": "job-tracker/MCP_ARCHITECTURE.md#22",
+          "source": "job-tracker/MCP_ARCHITECTURE.md",
+          "section": "6. Parity: names match, payloads drift",
+          "score": 0.495873
+        },
+        {
+          "rank": 5,
+          "chunk_id": "job-tracker/MCP_ARCHITECTURE.md#5",
+          "source": "job-tracker/MCP_ARCHITECTURE.md",
+          "section": "2. The two transports side by side",
+          "score": 0.491926
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "type": "normal",
+      "question": "What is the difference between job_deadline and follow_up_due_at?",
+      "expected_source": "job-tracker/GLOSSARY.md",
+      "expected_source_rank": 2,
+      "top_score": 0.694932,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "job-tracker/DOMAIN_AND_WORKFLOWS.md#12",
+          "source": "job-tracker/DOMAIN_AND_WORKFLOWS.md",
+          "section": "3. Employer deadline vs personal follow-up",
+          "score": 0.694932
+        },
+        {
+          "rank": 2,
+          "chunk_id": "job-tracker/GLOSSARY.md#2",
+          "source": "job-tracker/GLOSSARY.md",
+          "section": "Domain terms",
+          "score": 0.641227
+        },
+        {
+          "rank": 3,
+          "chunk_id": "job-tracker/DOMAIN_AND_WORKFLOWS.md#13",
+          "source": "job-tracker/DOMAIN_AND_WORKFLOWS.md",
+          "section": "3. Employer deadline vs personal follow-up",
+          "score": 0.620204
+        },
+        {
+          "rank": 4,
+          "chunk_id": "job-tracker/DOMAIN_AND_WORKFLOWS.md#14",
+          "source": "job-tracker/DOMAIN_AND_WORKFLOWS.md",
+          "section": "3. Employer deadline vs personal follow-up",
+          "score": 0.613885
+        },
+        {
+          "rank": 5,
+          "chunk_id": "job-tracker/ANALYTICS_ARCHITECTURE.md#35",
+          "source": "job-tracker/ANALYTICS_ARCHITECTURE.md",
+          "section": "5. Daily triage",
+          "score": 0.580072
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "type": "normal",
+      "question": "What happens to jobs when their company is deleted, and to an application when its job is deleted?",
+      "expected_source": "job-tracker/DATABASE_ERD.md",
+      "expected_source_rank": null,
+      "top_score": 0.494922,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "job-tracker/DOMAIN_AND_WORKFLOWS.md#41",
+          "source": "job-tracker/DOMAIN_AND_WORKFLOWS.md",
+          "section": "9. Deletion",
+          "score": 0.494922
+        },
+        {
+          "rank": 2,
+          "chunk_id": "job-tracker/FRONTEND_ARCHITECTURE.md#29",
+          "source": "job-tracker/FRONTEND_ARCHITECTURE.md",
+          "section": "6.3 Duplicate, delete, undo, import, export",
+          "score": 0.487922
+        },
+        {
+          "rank": 3,
+          "chunk_id": "job-tracker/DATABASE_ARCHITECTURE.md#43",
+          "source": "job-tracker/DATABASE_ARCHITECTURE.md",
+          "section": "8. Cascade behaviour (delete tree)",
+          "score": 0.462423
+        },
+        {
+          "rank": 4,
+          "chunk_id": "job-tracker/FRONTEND_ARCHITECTURE.md#30",
+          "source": "job-tracker/FRONTEND_ARCHITECTURE.md",
+          "section": "6.3 Duplicate, delete, undo, import, export",
+          "score": 0.461696
+        },
+        {
+          "rank": 5,
+          "chunk_id": "job-tracker/API_REFERENCE.md#16",
+          "source": "job-tracker/API_REFERENCE.md",
+          "section": "Companies (`/companies`, `app/routes.py:58`)",
+          "score": 0.422612
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "type": "normal",
+      "question": "Which two technical-debt items are priority P0?",
+      "expected_source": "job-tracker/TECHNICAL_DEBT_AND_ROADMAP.md",
+      "expected_source_rank": 1,
+      "top_score": 0.499139,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "job-tracker/TECHNICAL_DEBT_AND_ROADMAP.md#2",
+          "source": "job-tracker/TECHNICAL_DEBT_AND_ROADMAP.md",
+          "section": "Technical Debt and Roadmap",
+          "score": 0.499139
+        },
+        {
+          "rank": 2,
+          "chunk_id": "job-tracker/TECHNICAL_DEBT_AND_ROADMAP.md#1",
+          "source": "job-tracker/TECHNICAL_DEBT_AND_ROADMAP.md",
+          "section": "Technical Debt and Roadmap",
+          "score": 0.477485
+        },
+        {
+          "rank": 3,
+          "chunk_id": "job-tracker/TECHNICAL_DEBT_AND_ROADMAP.md#3",
+          "source": "job-tracker/TECHNICAL_DEBT_AND_ROADMAP.md",
+          "section": "Proposed future (separate from current)",
+          "score": 0.475453
+        },
+        {
+          "rank": 4,
+          "chunk_id": "job-tracker/README.md#3",
+          "source": "job-tracker/README.md",
+          "section": "Documents",
+          "score": 0.416688
+        },
+        {
+          "rank": 5,
+          "chunk_id": "job-tracker/TECHNICAL_DEBT_AND_ROADMAP.md#0",
+          "source": "job-tracker/TECHNICAL_DEBT_AND_ROADMAP.md",
+          "section": "Technical Debt and Roadmap",
+          "score": 0.382654
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "type": "normal",
+      "question": "How many REST paths are counted in the API reference, and what is added besides them?",
+      "expected_source": "job-tracker/API_REFERENCE.md",
+      "expected_source_rank": 1,
+      "top_score": 0.748248,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "job-tracker/API_REFERENCE.md#45",
+          "source": "job-tracker/API_REFERENCE.md",
+          "section": "Endpoint count",
+          "score": 0.748248
+        },
+        {
+          "rank": 2,
+          "chunk_id": "job-tracker/BACKEND_ARCHITECTURE.md#5",
+          "source": "job-tracker/BACKEND_ARCHITECTURE.md",
+          "section": "2. Module map",
+          "score": 0.522602
+        },
+        {
+          "rank": 3,
+          "chunk_id": "job-tracker/API_REFERENCE.md#28",
+          "source": "job-tracker/API_REFERENCE.md",
+          "section": "Applications (`/applications`, `app/routes.py:60`)",
+          "score": 0.498266
+        },
+        {
+          "rank": 4,
+          "chunk_id": "job-tracker/API_REFERENCE.md#30",
+          "source": "job-tracker/API_REFERENCE.md",
+          "section": "Stats and analytics",
+          "score": 0.494844
+        },
+        {
+          "rank": 5,
+          "chunk_id": "job-tracker/API_REFERENCE.md#0",
+          "source": "job-tracker/API_REFERENCE.md",
+          "section": "API Reference",
+          "score": 0.473739
+        }
+      ]
+    },
+    {
+      "id": "q19",
+      "type": "normal",
+      "question": "What does daily triage return, and does anything schedule or send it?",
+      "expected_source": "job-tracker/ANALYTICS_ARCHITECTURE.md",
+      "expected_source_rank": 1,
+      "top_score": 0.562647,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "job-tracker/ANALYTICS_ARCHITECTURE.md#34",
+          "source": "job-tracker/ANALYTICS_ARCHITECTURE.md",
+          "section": "5. Daily triage",
+          "score": 0.562647
+        },
+        {
+          "rank": 2,
+          "chunk_id": "job-tracker/TECHNICAL_DEBT_AND_ROADMAP.md#3",
+          "source": "job-tracker/TECHNICAL_DEBT_AND_ROADMAP.md",
+          "section": "Proposed future (separate from current)",
+          "score": 0.473905
+        },
+        {
+          "rank": 3,
+          "chunk_id": "job-tracker/ANALYTICS_ARCHITECTURE.md#8",
+          "source": "job-tracker/ANALYTICS_ARCHITECTURE.md",
+          "section": "2. Surfaces and data loading",
+          "score": 0.446449
+        },
+        {
+          "rank": 4,
+          "chunk_id": "job-tracker/ANALYTICS_ARCHITECTURE.md#36",
+          "source": "job-tracker/ANALYTICS_ARCHITECTURE.md",
+          "section": "5. Daily triage",
+          "score": 0.443684
+        },
+        {
+          "rank": 5,
+          "chunk_id": "job-tracker/MCP_TOOLS_RESOURCES_PROMPTS.md#30",
+          "source": "job-tracker/MCP_TOOLS_RESOURCES_PROMPTS.md",
+          "section": "4. Prompts (3)",
+          "score": 0.414554
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "type": "normal",
+      "question": "Is there a guard controlling which application stage can move to which other stage?",
+      "expected_source": "job-tracker/DOMAIN_AND_WORKFLOWS.md",
+      "expected_source_rank": 2,
+      "top_score": 0.413795,
+      "results": [
+        {
+          "rank": 1,
+          "chunk_id": "job-tracker/FRONTEND_ARCHITECTURE.md#28",
+          "source": "job-tracker/FRONTEND_ARCHITECTURE.md",
+          "section": "6.2 Stage moves and next step — optimistic with rollback",
+          "score": 0.413795
+        },
+        {
+          "rank": 2,
+          "chunk_id": "job-tracker/DOMAIN_AND_WORKFLOWS.md#10",
+          "source": "job-tracker/DOMAIN_AND_WORKFLOWS.md",
+          "section": "2. Application lifecycle",
+          "score": 0.369417
+        },
+        {
+          "rank": 3,
+          "chunk_id": "job-tracker/MCP_TOOLS_RESOURCES_PROMPTS.md#29",
+          "source": "job-tracker/MCP_TOOLS_RESOURCES_PROMPTS.md",
+          "section": "3. Resources (3)",
+          "score": 0.358059
+        },
+        {
+          "rank": 4,
+          "chunk_id": "job-tracker/DOMAIN_AND_WORKFLOWS.md#8",
+          "source": "job-tracker/DOMAIN_AND_WORKFLOWS.md",
+          "section": "2. Application lifecycle",
+          "score": 0.337223
+        },
+        {
+          "rank": 5,
+          "chunk_id": "job-tracker/DOMAIN_AND_WORKFLOWS.md#43",
+          "source": "job-tracker/DOMAIN_AND_WORKFLOWS.md",
+          "section": "11. Summary status table",
+          "score": 0.30767
+        }
+      ]
+    }
+  ],
+  "index": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "dimension": 384,
+    "chunk_count": 462,
+    "metric": "cosine_similarity"
+  }
+}
