@@ -70,6 +70,7 @@ Options: `python ingest.py --data data --out chunks.jsonl --chunk-size 700 --ove
 - [Phase 2 developer learning guide](docs/architecture/phase2-embeddings-vector-search-developer-learning-guide.md)
 - [Phase 2 vector store decision](docs/architecture/phase2-vector-store-decision.md)
 - [Phase 3 retrieval evaluation](docs/reports/2026-12-29-phase3-retrieval-evaluation.md)
+- [Phase 3 developer learning guide](docs/architecture/phase3-retrieval-evaluation-developer-learning-guide.md)
 
 ## Data rule
 

@@ -144,3 +144,7 @@ change.
   claim.
 - No LLM answer, citation validation, refusal, API, or security behaviour is
   implemented in this phase.
+
+## Further reading
+
+- [Phase 3 developer learning guide](../architecture/phase3-retrieval-evaluation-developer-learning-guide.md)
