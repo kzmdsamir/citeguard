@@ -160,7 +160,7 @@ remained untracked.
 
 ## Further reading
 
-- [Phase 2 developer learning guide](2026-12-29-phase2-embeddings-vector-search-developer-learning-guide.md)
+- [Phase 2 developer learning guide](../architecture/phase2-embeddings-vector-search-developer-learning-guide.md)
   — embeddings mathematics, FAISS/cosine walkthrough, code tour, interview
   preparation, exercises, and knowledge check. This report remains the
   authoritative record of implementation and verification.

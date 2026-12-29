@@ -5,9 +5,9 @@ Status: Phase 2 merged to `main` (PR #4, issue #3 closed)
 
 This guide teaches how CiteGuard Phase 2 actually works, using
 [`vector_store.py`](../../vector_store.py) as the source of truth for code
-behaviour, the [Phase 2 engineering report](2026-12-29-phase2-embeddings-vectordb.md)
+behaviour, the [Phase 2 engineering report](../reports/2026-12-29-phase2-embeddings-vectordb.md)
 for recorded measurements, and the
-[vector store decision](../architecture/phase2-vector-store-decision.md) for the
+[vector store decision](phase2-vector-store-decision.md) for the
 FAISS-versus-Chroma choice. It supplements the engineering report; it does not
 replace it.
 
@@ -212,7 +212,7 @@ your documents, not your metadata. CiteGuard keeps those beside the index.
 
 ### 4.2 Why FAISS instead of Chroma?
 
-From the [decision record](../architecture/phase2-vector-store-decision.md),
+From the [decision record](phase2-vector-store-decision.md),
 for a 462-chunk single-user local corpus:
 
 | Area | FAISS | Chroma |
@@ -451,7 +451,7 @@ evaluation question, not something Phase 2 claims.
 
 ## 8. Real Phase 2 results and interpretation
 
-Recorded evidence from the [engineering report](2026-12-29-phase2-embeddings-vectordb.md)
+Recorded evidence from the [engineering report](../reports/2026-12-29-phase2-embeddings-vectordb.md)
 (Linux x86_64, 4 cores, Python 3.12.3, CPU only):
 
 | Fact | Recorded value |
@@ -812,8 +812,8 @@ Rebuilding `.citeguard-index/` is safe — it is generated and gitignored.
 - Implementation: [`vector_store.py`](../../vector_store.py),
   [`tests/test_vector_store.py`](../../tests/test_vector_store.py),
   [`requirements.txt`](../../requirements.txt)
-- Recorded evidence: [Phase 2 engineering report](2026-12-29-phase2-embeddings-vectordb.md)
-- Design choice: [Phase 2 vector store decision](../architecture/phase2-vector-store-decision.md)
+- Recorded evidence: [Phase 2 engineering report](../reports/2026-12-29-phase2-embeddings-vectordb.md)
+- Design choice: [Phase 2 vector store decision](phase2-vector-store-decision.md)
 - Evaluation questions: [`eval/questions.jsonl`](../../eval/questions.jsonl)
 - Model card: `sentence-transformers/all-MiniLM-L6-v2` on Hugging Face
   (384-dimensional dense vectors, mean pooling, 256 word-piece truncation)
