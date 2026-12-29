@@ -82,6 +82,14 @@ def _faiss():
     return faiss
 
 
+def embedding_text(chunk: dict) -> str:
+    """Add source/section context for embedding without changing stored text."""
+    context = [f"Source: {chunk['source']}"]
+    if chunk["section"].strip():
+        context.append(f"Section: {chunk['section']}")
+    return "\n".join(context) + "\n\n" + chunk["text"]
+
+
 def build_index(
     chunks: Sequence[dict],
     embedder: Embedder,
@@ -93,7 +101,7 @@ def build_index(
     if not chunks:
         raise VectorStoreError("cannot index an empty chunk list")
     started = time.perf_counter()
-    vectors = _normalized(embedder([chunk["text"] for chunk in chunks]))
+    vectors = _normalized(embedder([embedding_text(chunk) for chunk in chunks]))
     if vectors.shape[0] != len(chunks):
         raise VectorStoreError("embedder returned a different number of vectors than chunks")
 
@@ -109,6 +117,7 @@ def build_index(
         "chunk_count": len(chunks),
         "metric": "cosine_similarity",
         "store": "faiss IndexFlatIP over L2-normalized vectors",
+        "embedding_text": "source and section context prepended to chunk text",
     }
     # Write complete replacements, then swap them in. A rebuild therefore
     # replaces the old corpus instead of duplicating chunk IDs.
