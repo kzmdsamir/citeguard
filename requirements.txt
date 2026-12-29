@@ -1,0 +1,7 @@
+# Phase 2 local embeddings and vector search.
+# On Linux, install the CPU build of torch first to avoid CUDA packages:
+#   pip install --index-url https://download.pytorch.org/whl/cpu torch==2.16.0
+torch==2.16.0
+sentence-transformers==6.3.0
+faiss-cpu==1.16.1
+numpy==2.6.0
