@@ -65,6 +65,7 @@ Options: `python ingest.py --data data --out chunks.jsonl --chunk-size 700 --ove
 - [Phase 1 audit and hardening](docs/reports/2026-12-29-phase1-audit-hardening.md)
 - [Phase 1 real documents](docs/reports/2026-12-29-phase1-real-documents.md)
 - [Phase 2 embeddings and vector search](docs/reports/2026-12-29-phase2-embeddings-vectordb.md)
+- [Phase 2 developer learning guide](docs/reports/2026-12-29-phase2-embeddings-vector-search-developer-learning-guide.md)
 - [Phase 2 vector store decision](docs/architecture/phase2-vector-store-decision.md)
 
 ## Data rule

@@ -158,6 +158,13 @@ missed the top 5. This is a smoke observation, not the Phase 3 retrieval
 evaluation. Generated files (`chunks.jsonl`, `.citeguard-index/`, `.venv/`)
 remained untracked.
 
+## Further reading
+
+- [Phase 2 developer learning guide](2026-12-29-phase2-embeddings-vector-search-developer-learning-guide.md)
+  — embeddings mathematics, FAISS/cosine walkthrough, code tour, interview
+  preparation, exercises, and knowledge check. This report remains the
+  authoritative record of implementation and verification.
+
 ## Limitations and next step
 
 - No retrieval hit rate has been measured yet.
